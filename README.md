@@ -1,4 +1,4 @@
 # myFirst-demo
 this is my first git repesotary 
 <br>
-Author-Karshini
+Author-Karshini(Raghu College)
